@@ -7,3 +7,11 @@ The suffix `SBS` as in [`AvatarOverviewSBS`](../blob/development/core/src/compon
 
 ## Vertically - VS
 The suffix `VS` as in [`FooterOverviewVS`](../blob/development/core/src/components/Footer/Footer.stories.tsx) will align the dark theme and light theme component vertically.
+
+# Light Theme and Dark Theme 
+
+Per default, all our components in storybook will be shown in light theme only. However, when a suffix [SBS](https://github.com/SCALARA-GmbH/ui-core/wiki/Storybook#horizontally---sbs-side-by-side) or [VS](https://github.com/SCALARA-GmbH/ui-core/wiki/Storybook#vertically---vs) is added to the story name and the component is wrapped inside the following `div`, the dark theme will appear in storybook: 
+
+`<div style={{ backgroundColor: theme.colors.background.primary, padding: 16 }}></div>`
+
+
