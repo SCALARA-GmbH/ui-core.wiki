@@ -14,4 +14,6 @@ Per default, all our components in storybook will be shown in light theme only. 
 
 `<div style={{ backgroundColor: theme.colors.background.primary, padding: 16 }}></div>`
 
+See a working example of the code [here](../blob/development/core/src/components/DataTable/DataTable.stories.tsx) and its equivalent in [storybook](https://stage-ui.scalara.de/?path=/story/components-datatable--data-table-overview-vs).
+
 
